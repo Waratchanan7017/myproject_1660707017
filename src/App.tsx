@@ -22,11 +22,11 @@ function useInventory() {
 
   const [products, setProducts] = useState<Product[]>([
 
-    { id: 1, name: 'Velvet Matte Lipstick', price: 299, quantity: 5 },
+    { id: 1, name: 'Neon Gaming Keyboard', price: 2500, quantity: 5 },
 
-    { id: 2, name: 'Long-Lasting Oil Control Foundation', price: 450, quantity: 0 },
+    { id: 2, name: 'RGB Gaming Mouse', price: 1200, quantity: 0 },
 
-    { id: 3, name: 'Professional Eyeshadow Palette', price: 990, quantity: 12 },
+    { id: 3, name: 'UltraWide Monitor 165Hz', price: 8900, quantity: 12 },
 
   ])
 
